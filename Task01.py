@@ -7,16 +7,16 @@ class Elevator:
     def floor_up(self):
         if self.current_floor < self.bottom_floor:
             self.current_floor += 1
-            print(f"Elevator moving to {self.current_floor}")
+            print(f"Elevator is now at {self.current_floor}")
         else :
-            print(f"At top floor")
+            print(f"Already at top floor")
 
     def floor_down(self):
         if  self.current_floor > self.Top_floor:
             self.current_floor -= 1
-            print(f"Elevator moving to {self.current_floor}")
+            print(f"Elevator is now at {self.current_floor}")
         else:
-            print(f"At bottom floor")
+            print(f"already at bottom floor")
 
     def go_to_floor(self, target_floor):
         while target_floor > self.current_floor:
